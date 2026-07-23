@@ -2,7 +2,7 @@
   "name": "@softwarity/loading-indicator",
   "version": "3.0.2",
   "author": "Softwarity",
-  "license": "MIT",
+  "license": "Apache-2.0",
   "description": "Angular Material 3 expressive loading indicator with smooth morphing animation",
   "repository": {
     "type": "git",
