@@ -1,4 +1,4 @@
-import { Component, computed, input, signal, OnInit, OnDestroy, booleanAttribute, numberAttribute } from '@angular/core';
+import { Component, computed, input, signal, OnInit, OnDestroy, booleanAttribute, numberAttribute, ChangeDetectionStrategy } from '@angular/core';
 
 /**
  * Material 3 Expressive Loading Indicator
@@ -20,6 +20,7 @@ import { Component, computed, input, signal, OnInit, OnDestroy, booleanAttribute
       </svg>
     </div>
   `,
+  changeDetection: ChangeDetectionStrategy.Eager,
   styles: `
     .loading-container {
       display: flex;

@@ -11,7 +11,7 @@ jobs:
           token: ${{ secrets.PAT_TOKEN }}
       - uses: actions/setup-node@v4
         with:
-          node-version: '20'
+          node-version: '24'
       - run: git config user.name "$GITHUB_ACTOR"
       - run: git config user.email ""
       - name: Version, prepare next release notes, and push
