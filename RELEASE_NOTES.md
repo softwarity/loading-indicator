@@ -2,6 +2,14 @@
 
 ## NEXT RELEASE
 
+### Licensing
+
+- **Relicensed under Apache-2.0** - the project switched from MIT to Apache-2.0, for its explicit patent grant.
+
+### Compatibility
+
+- **Angular 21.2 becomes the minimum** (it was 21.0). The library is built with Angular 22.
+
 ### Security
 
 - **Published without a stored token** - the package now reaches npm through trusted publishing: npm accepts it only from this repository's release job, once approved, with its provenance. Nothing changes in how it is used.
